@@ -3,9 +3,9 @@
     "id": "stepanovsk-online",
     "title": "Stepanovsk: Online",
     "version": "0.1.0a",
-    "logo_url": "https://raw.githubusercontent.com/StepanovskTeam/launcher-manifest/main/assets/logo.png",
-    "banner_url": "https://raw.githubusercontent.com/StepanovskTeam/launcher-manifest/main/assets/banner.jpg",
-    "icon_url": "https://raw.githubusercontent.com/StepanovskTeam/launcher-manifest/main/assets/icon.png",
+    "logo_url": "https://raw.githubusercontent.com/StepanovskTeam/launcher-manifest/main/assets/stpo/logo.png",
+    "banner_url": "https://raw.githubusercontent.com/StepanovskTeam/launcher-manifest/main/assets/stpo/banner.jpg",
+    "icon_url": "https://raw.githubusercontent.com/StepanovskTeam/launcher-manifest/main/assets/stpo/icon.png",
     "description": "Новое поколение старой серии игр Stepanovsk. Включает как локальные дела, так и полноценный онлайн.",
     "mc_version": "1.21.1",
     "loader": { "type": "neoforge", "version": "21.1.268" },
@@ -15,8 +15,8 @@
       {
         "id": "1_test_heist",
         "name": "Test Heist: одиночное дело",
-        "description": "Демонстрационная миссия",
-        "template_zip_url": "https://raw.githubusercontent.com/StepanovskTeam/launcher-manifest/main/dlc/heist.zip"
+        "description": "Демонстрационная миссия Stepanovsk Online",
+        "template_zip_url": "https://raw.githubusercontent.com/StepanovskTeam/launcher-manifest/main/dlc/stpo/test-heist.zip"
       }
     ]
   }
