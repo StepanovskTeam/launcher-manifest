@@ -2,7 +2,7 @@
   {
     "id": "stepanovsk-online",
     "title": "Stepanovsk: Online",
-    "version": "0.1.0b",
+    "version": "0.1.0c",
     "logo_url": "https://raw.githubusercontent.com/StepanovskTeam/launcher-manifest/main/assets/stpo/logo.png",
     "banner_url": "https://raw.githubusercontent.com/StepanovskTeam/launcher-manifest/main/assets/stpo/banner.jpg",
     "icon_url": "https://raw.githubusercontent.com/StepanovskTeam/launcher-manifest/main/assets/stpo/icon.png",
@@ -10,7 +10,7 @@
     "netauth_protected": true,
     "mc_version": "1.21.1",
     "loader": { "type": "neoforge", "version": "21.1.268" },
-    "client_zip_url": "https://github.com/StepanovskTeam/launcher-manifest/releases/download/stpo-client/client.zip",
+    "client_zip_url": "https://github.com/StepanovskTeam/launcher-manifest/releases/download/0.1.0c/client.zip",
     "jvm_args": [],
     "discord_client_id": "1576992917980057600",
     "dlc_missions": [
